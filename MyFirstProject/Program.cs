@@ -1,22 +1,14 @@
-﻿Student student = new Student();
+﻿int itemPrice = 25;
+int walletBalance = 40;
+bool isStoreOpen = true;
 
-Console.WriteLine("Enter student name:");
-student.Name = Console.ReadLine();
+bool canBuy = (walletBalance >= itemPrice) && isStoreOpen;
 
-Console.WriteLine("Enter Computer grade:"); 
-student.ComputerGrade = Convert.ToDouble(Console.ReadLine());
-
-Console.WriteLine("Enter Mathematics grade:");
-student.MathematicsGrade = Convert.ToDouble(Console.ReadLine());
-
-Console.WriteLine("Enter Science grade:");
-student.ScienceGrade = Convert.ToDouble(Console.ReadLine());
-
-double total = student.GetTotal();
-double percentage = student.GetPercentage();
-string grade = student.GetGrade();
-
-Console.WriteLine("Name: " + student.Name);
-Console.WriteLine("Total Marks: " + total);
-Console.WriteLine("Percentage : " + percentage);
-Console.WriteLine("Grade: " + grade);
+if (canBuy)
+{
+    Console.WriteLine("canBuy");
+}
+else
+{
+    Console.WriteLine("You cannot buy the item.");
+}
